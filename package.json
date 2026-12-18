@@ -1,5 +1,5 @@
 {
-  "name": "antigravity-shell",
+  "name": "@atlas-pad/antigravity-shell",
   "version": "0.1.0",
   "description": "Standalone, interactive Antigravity-style dark obsidian desktop demo shell for React.",
   "license": "MIT",
@@ -32,12 +32,13 @@
   ],
   "keywords": [
     "antigravity",
-    "agent",
-    "demo",
-    "shell",
-    "interactive",
     "react",
-    "mcp-apps"
+    "interactive-demo",
+    "product-demo",
+    "ai-agent",
+    "mcp-apps",
+    "dark-mode",
+    "atlaspad"
   ],
   "peerDependencies": {
     "lucide-react": ">=0.400.0",
@@ -62,5 +63,8 @@
     "prepare": "npm run build",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

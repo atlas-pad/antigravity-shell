@@ -1,5 +1,7 @@
 # antigravity-shell
 
+[![npm version](https://img.shields.io/npm/v/@atlas-pad/antigravity-shell?color=1f4d3a)](https://www.npmjs.com/package/@atlas-pad/antigravity-shell) [![License: MIT](https://img.shields.io/badge/License-MIT-ffdc4a.svg)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-atlaspad.ai-1f4d3a)](https://atlaspad.ai) [![Discord](https://img.shields.io/badge/Discord-Join-5865F2)](https://discord.gg/yRRkJKAUc)
+
 Standalone, interactive **Antigravity-style** dark obsidian desktop demo shell for React.
 
 Showcase your web app, MCP App side panel, or agent workflow inside an Antigravity-inspired desktop shell right on your landing page or docs—zero backend and zero live LLM calls required.
@@ -14,8 +16,8 @@ npm install antigravity-shell lucide-react
 
 ```tsx
 import { useRef, useState } from "react";
-import { AntigravityShell, AntigravityToolRow } from "antigravity-shell";
-import "antigravity-shell/style.css";
+import { AntigravityShell, AntigravityToolRow } from "@atlas-pad/antigravity-shell";
+import "@atlas-pad/antigravity-shell/style.css";
 
 export function Demo() {
   const messagesRef = useRef<HTMLDivElement>(null);
